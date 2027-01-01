@@ -1,0 +1,54 @@
+{
+  "n_samples": 1000,
+  "n_features": 16,
+  "cv_folds": 5,
+  "models": {
+    "logreg": {
+      "roc_auc": 0.7715,
+      "f1_at_05": 0.52931
+    },
+    "rf": {
+      "roc_auc": 0.94254,
+      "f1_at_05": 0.7764
+    },
+    "hgb": {
+      "roc_auc": 0.94368,
+      "f1_at_05": 0.80838
+    },
+    "lgbm": {
+      "roc_auc": 0.94187,
+      "f1_at_05": 0.81548
+    },
+    "ensemble_blend": {
+      "roc_auc": 0.94511,
+      "f1_at_05": 0.81682
+    }
+  },
+  "best_model": "ensemble_blend",
+  "top_features": [
+    {
+      "feature": "feat_11",
+      "importance": 0.06685
+    },
+    {
+      "feature": "feat_14",
+      "importance": 0.02273
+    },
+    {
+      "feature": "feat_04",
+      "importance": 0.01766
+    },
+    {
+      "feature": "feat_02",
+      "importance": 0.01599
+    },
+    {
+      "feature": "feat_03",
+      "importance": 0.00787
+    },
+    {
+      "feature": "feat_10",
+      "importance": 0.0037
+    }
+  ]
+}
